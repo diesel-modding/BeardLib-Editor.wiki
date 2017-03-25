@@ -8,7 +8,7 @@ Currently you can just play around with the editor.
 Keys(some function only in the dev branch)
 
 Key | Function
---- | --- | ---
+--- | ---
 W,A,S,D | Camera movement, pretty self explanatory |
 E,Q | Moves camera up and down |
 Shift Hold | Allows to move the camera
