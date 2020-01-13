@@ -1,2 +1,1 @@
-WIP
-More here - https://modworkshop.net/wiki.php?action=categories&cid=5
+https://wiki.modworkshop.net/books/payday-2/chapter/beardlib-editor
